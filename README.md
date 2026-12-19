@@ -1,6 +1,10 @@
 # EntryPass AI
 
-Explore 12 fictional Nigerian events, compare ticket prices with your own AI provider and make a demonstration reservation. EntryPass AI is an independent project by **Julius Edicha** built with the official TensorPass AI Connect SDK. TensorPass has not endorsed the project. No partnership or employment relationship is implied.
+EntryPass AI is an intelligent event discovery and ticket reservation demonstration powered by TensorPass AI Connect, featuring 16 read-only AI tools, contextual event recommendations, event comparison, budget planning and user-controlled ticket reservations.
+
+**[Open the live application](https://entrypass-ai.vercel.app/)**
+
+Built independently by **Julius Edicha** using the official TensorPass AI Connect SDK. TensorPass has not endorsed this project. No partnership or employment relationship is implied.
 
 ![EntryPass AI landing page with event discovery and a question field](docs/screenshots/home.png)
 
@@ -90,6 +94,6 @@ The Node suite includes scripted AI Connect sessions with predetermined tool cho
 
 ## Hosting and licensing
 
-Use a Next.js host with HTTPS, Node runtime support, image optimisation and custom response headers. A static export alone does not cover the dynamic ticket and reservation routes. [Vercel’s Next.js integration](https://vercel.com/docs/frameworks/full-stack/nextjs) is a candidate. Verify wallet permissions, sign-in popups and origin-specific storage on a private preview before publication. The [deployment configuration](vercel.json) uses npm ci and Webpack. Select Node.js 26.x and verify preview protection before any upload. No public deployment is configured.
+The live application runs on Vercel with Next.js and Node.js 26.x. The [deployment configuration](vercel.json) uses `npm ci` and `npm run build -- --webpack`. Preview deployments require authentication. Wallet authorisation and locally saved demo reservations are specific to each browser origin.
 
 See the [illustration provenance](docs/assets.md) and [third-party notices](docs/attribution.md). Plus Jakarta Sans is distributed under the [SIL Open Font License](public/font-license.txt). Third-party licences remain with their respective owners. Original EntryPass AI source code is available under the [MIT licence](LICENSE), Copyright (c) 2026 Julius Edicha. Artwork and third-party materials are excluded from this grant.
