@@ -1,0 +1,96 @@
+.page {
+  max-width: 1080px;
+}
+.pass {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  margin-bottom: 24px;
+  height: auto;
+  scroll-margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+.body {
+  padding: 22px;
+  border-left: 2px dashed var(--line);
+}
+.body > div:first-child {
+  margin-top: 0;
+  color: var(--dark);
+}
+.active,
+.inactive {
+  border-radius: 24px;
+  padding: 6px 12px;
+  background: #d5fae6;
+  color: #075b38;
+  font-size: 12px;
+}
+.inactive {
+  background: var(--line);
+  color: var(--ink);
+}
+.codes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 12px;
+}
+.codes > div {
+  display: grid;
+  text-align: center;
+  justify-items: center;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  break-inside: avoid;
+}
+.codes small {
+  display: block;
+  color: #475467;
+  margin-top: 6px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.actions strong {
+  width: 100%;
+}
+@media (max-width: 760px) {
+  .pass {
+    display: block;
+  }
+  .body {
+    border: 0;
+    border-top: 2px dashed var(--line);
+    padding: 16px;
+  }
+  .actions button {
+    width: 100%;
+  }
+}
+@media print {
+  .actions,
+  .page > div,
+  .page > p,
+  .page > a,
+  .page h2,
+  .page:has([data-print]) .pass:not([data-print]),
+  .page .pass[data-ticket="cancelled"],
+  .page ~ footer {
+    display: none;
+  }
+  .page .pass {
+    display: block;
+    overflow: visible;
+  }
+  .page .body {
+    border: none;
+  }
+  .page .codes {
+    display: block;
+  }
+  .page .codes > div {
+    margin: 12px;
+  }
+}

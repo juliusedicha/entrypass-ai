@@ -1,0 +1,33 @@
+.results {
+  max-width: 100%;
+  padding: 12px 0;
+  white-space: normal;
+}
+.results > strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--dark);
+}
+.results > button,
+.results > a {
+  margin: 10px 6px 0 0;
+}
+.table {
+  overflow: auto;
+  max-width: 100%;
+}
+.table table {
+  border-collapse: collapse;
+  background: white;
+  font-size: 13px;
+}
+.table th,
+.table td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid var(--line);
+}
+.table caption {
+  padding: 8px;
+  background: var(--light);
+}
